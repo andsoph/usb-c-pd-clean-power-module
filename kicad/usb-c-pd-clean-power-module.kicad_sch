@@ -1,0 +1,350 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7dfa5ccc-a027-4643-befc-c00ee57b0b2d")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 237.49 72.39)
+		(size 39.37 57.15)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3da2637e-a5b4-408a-bf1d-b87a00af5bb8")
+		(property "Sheetname" "08_Output_Connectors_Indicators"
+			(at 237.49 71.6784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "08_Output_Connectors_Indicators.kicad_sch"
+			(at 237.49 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb-c-pd-clean-power-module"
+				(path "/7dfa5ccc-a027-4643-befc-c00ee57b0b2d"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 67.31 53.34)
+		(size 35.56 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "87719df3-8f8c-4a7b-91bc-a1b53986ff2b")
+		(property "Sheetname" "02_PD_Sink_Controller"
+			(at 67.31 52.6284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_PD_Sink_Controller.kicad_sch"
+			(at 67.31 88.2146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb-c-pd-clean-power-module"
+				(path "/7dfa5ccc-a027-4643-befc-c00ee57b0b2d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 68.58 109.22)
+		(size 33.02 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8c651b95-0542-4cee-8e88-214da025af7f")
+		(property "Sheetname" "03_Power_Path_ORing"
+			(at 68.58 108.5084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Power_Path_ORing .kicad_sch"
+			(at 68.58 152.9846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb-c-pd-clean-power-module"
+				(path "/7dfa5ccc-a027-4643-befc-c00ee57b0b2d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 46.99)
+		(size 40.64 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8d30db18-8567-4167-9520-f1a85665afef")
+		(property "Sheetname" "05_Post_Regulation_Filter"
+			(at 173.99 46.2784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_Post_Regulation_Filter.kicad_sch"
+			(at 173.99 93.2946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb-c-pd-clean-power-module"
+				(path "/7dfa5ccc-a027-4643-befc-c00ee57b0b2d"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 179.07 113.03)
+		(size 36.83 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8f4d7118-cf78-46bc-b8e8-5e996bcf610a")
+		(property "Sheetname" "07_LDO_1V8"
+			(at 179.07 112.3184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "07_LDO_1V8.kicad_sch"
+			(at 179.07 155.5246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb-c-pd-clean-power-module"
+				(path "/7dfa5ccc-a027-4643-befc-c00ee57b0b2d"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 77.47)
+		(size 34.29 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a5f910ec-6b72-41a5-b537-a5808b29409a")
+		(property "Sheetname" "01_USB-C_Connector_Protection"
+			(at 17.78 76.7584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_USB-C_Connector_Protection.kicad_sch"
+			(at 17.78 133.9346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb-c-pd-clean-power-module"
+				(path "/7dfa5ccc-a027-4643-befc-c00ee57b0b2d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 113.03)
+		(size 36.83 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b298aae0-500a-45c3-a237-192ca23cbb98")
+		(property "Sheetname" "06_LDO_3V3"
+			(at 120.65 112.3184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_LDO_3V3.kicad_sch"
+			(at 120.65 156.7946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb-c-pd-clean-power-module"
+				(path "/7dfa5ccc-a027-4643-befc-c00ee57b0b2d"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 49.53)
+		(size 35.56 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cc890cca-824b-403a-a8af-331322a7833e")
+		(property "Sheetname" "04_Buck_or_BuckBoost_Regulator"
+			(at 120.65 48.8184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_Buck_or_BuckBoost_Regulator.kicad_sch"
+			(at 120.65 95.8346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usb-c-pd-clean-power-module"
+				(path "/7dfa5ccc-a027-4643-befc-c00ee57b0b2d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
